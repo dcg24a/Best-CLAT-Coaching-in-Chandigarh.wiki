@@ -8,7 +8,7 @@ Our faculties have more than 5 years of experience in taking law coaching classe
 
 Hostel Facility Available for Students From Out Of Station. Special Separate Hostel Facility for Both Girls & Boys.
 
-Addrss: Building No.215,Near ICICI Bank,, Sub. City Center, Sector 34A, Sector 34, Chandigarh, 160022 
+Address: Building No.215,Near ICICI Bank,, Sub. City Center, Sector 34A, Sector 34, Chandigarh, 160022 
 
 Phone no: 084273 39559, 070877 85281
 
